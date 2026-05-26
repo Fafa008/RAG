@@ -12,7 +12,7 @@ from tqdm import tqdm
 import chromadb
 from chromadb.config import Settings as ChromaSettings
 
-from langchain_chroma import Chroma
+from langchain_community.vectorstores import Chroma
 from langchain_huggingface import HuggingFaceEmbeddings
 from langchain_core.documents import Document
 
